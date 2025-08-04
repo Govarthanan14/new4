@@ -1,5 +1,5 @@
 {
-   "name": "hiresight-frontend",
+  "name": "hiresight-frontend",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -14,7 +14,8 @@
     "react-router-dom": "^6.8.1",
     "lucide-react": "^0.244.0",
     "pdf-lib": "^1.17.1",
-    "pdfjs-dist": "^3.11.174"
+    "pdfjs-dist": "^3.11.174",
+    "vite": "^4.3.9"
   },
   "devDependencies": {
     "@types/react": "^18.0.37",
@@ -22,8 +23,6 @@
     "@vitejs/plugin-react": "^4.0.0",
     "autoprefixer": "^10.4.14",
     "postcss": "^8.4.24",
-    "tailwindcss": "^3.3.2",
-    "vite": "^4.3.9"
+    "tailwindcss": "^3.3.2"
   }
 }
- 
